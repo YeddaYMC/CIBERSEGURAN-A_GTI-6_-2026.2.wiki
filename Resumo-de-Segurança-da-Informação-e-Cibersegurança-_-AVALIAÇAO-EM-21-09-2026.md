@@ -33,6 +33,13 @@
 ---
 
 ## Documento 2: Fundamentos – Tríade CIA
+
+C — Confidentiality (Confidencialidade)
+
+I — Integrity (Integridade)
+
+A — Availability (Disponibilidade)
+
 *(Arquivo: `2 - Fund. de Segurança da Informação - CIA (17-08-26).pdf`)*
 
 * **Ativos de Informação:**

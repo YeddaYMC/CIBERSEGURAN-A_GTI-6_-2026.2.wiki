@@ -66,6 +66,42 @@
     2. **ONDE está a informação?** $\rightarrow$ Estados (Transmissão, Armazenamento e Processamento).
     3. **COMO proteger?** $\rightarrow$ Contramedidas (Tecnologia, Políticas/Práticas e Pessoas).
   * **Para:** Oferecer uma visão completa e estruturada da segurança em todos os estados do dado.
+ESSE MODELO BUSCA GARANTIR QUE EM CADA ESTADO DA INFORMAÇÃO SE PROTEJA OS PRINCIPIOS CIA (Confidencialidade, Integridade e Disponibilidade) POR MEIO DE TECNOLOGIAS, POLITICAS E PESSOAS(treinamento).
+
+
+
+
+
+```
+               +-------------------------------------------------------+
+              /                                                       /|
+             /                  1- O QUE GARANTIR?                   / |
+            /   Confidencialidade | Integridade | Disponibilidade   /  |
+           /                         (CIA)                         /   |
+          +-------------------------------------------------------+    |
+          |                                                       | 3- |
+          | 2- ESTADO (Onde está a informação?)                   | COMO
+          |                                                       | PRO-
+          |  • Transmissão (Envio)                                | TE-
+          |  • Armazenamento (Recebido)                           | GER?
+          |  • Processamento (Em uso)                             |    |
+          |                                                       | Pro-
+          |                                                       | tegen-
+          |                                                       | do os
+          |                                                       | ati-
+          |                                                       | vos:
+          |                                                       | •Tec-
+          |                                                       |  nologia
+          |                                                       | •Pessoas
+          |                                                       | •Polí-
+          |                                                       |  ticas
+          |                                                       | (Miti-
+          |                                                       |  gar)
+          |                                                       | /
+          +-------------------------------------------------------+/
+
+```
+
 
 * **Hash (ex.: MD5):**
   * **O que é:** Um algoritmo matemático unidirecional.

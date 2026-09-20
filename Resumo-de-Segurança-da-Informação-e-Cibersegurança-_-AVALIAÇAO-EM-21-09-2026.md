@@ -22,6 +22,11 @@
 
 * **Creeper (1971) e Morris Worm (1988):**
   * **O que é:** Os primeiros códigos autorreplicáveis da história na ARPANET e na Internet.
+
+ARPANET: Primeira rede de computadores em pacote (ancestral da internet).
+
+Internet: Rede global que interconecta redes de computadores no mundo todo.
+
   * **Como funciona:** O Creeper apenas exibia uma mensagem; o Morris Worm explorava estouro de *buffer* (*buffer overflow*) para se espalhar.
   * **Para:** Mostrar a evolução dos programas autorreplicáveis de meros testes práticos para incidentes de impacto global.
 
